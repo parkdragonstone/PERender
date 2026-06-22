@@ -1,0 +1,7 @@
+# PySide6 6.11 failed to load its Qt DLLs on the original Windows machine
+# (WinError 127), so Windows is pinned to the known-good 6.8 LTS build.
+# macOS / Linux can use a current release.
+PySide6==6.8.1.1 ; platform_system == "Windows"
+PySide6>=6.8 ; platform_system != "Windows"
+opencv-python>=4.8
+numpy>=1.24
